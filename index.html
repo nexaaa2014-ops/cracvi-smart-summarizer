@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cracvi Smart Summarizer</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 24px;
+  font-family: Arial, sans-serif;
+  background: #f4f7fc;
+  color: #17233d;
+}
+main {
+  max-width: 600px;
+  margin: 35px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 8px 35px #17233d12;
+}
+header { text-align: center; }
+.logo {
+  font-size: 38px;
+  color: #2878e8;
+  font-weight: bold;
+}
+h1 { font-size: 23px; }
+p { color: #68758b; line-height: 1.5; }
+textarea {
+  width: 100%;
+  min-height: 190px;
+  padding: 15px;
+  border: 1px solid #dce3ee;
+  border-radius: 12px;
+  resize: vertical;
+  font: inherit;
+}
+button {
+  width: 100%;
+  margin-top: 15px;
+  padding: 15px;
+  border: 0;
+  border-radius: 12px;
+  background: #2878e8;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+}
+button:disabled { opacity: .5; }
+#result {
+  margin-top: 22px;
+  padding: 16px;
+  background: #f4f7fc;
+  border-radius: 12px;
+  white-space: pre-wrap;
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="logo">CRACVI</div>
+<h1>Smart Summarizer</h1>
+<p>Turn lengthy text into clear, concise summaries.</p>
+</header>
+
+<textarea id="source" placeholder="Paste your text here..."></textarea>
+<button id="summarize">Summarize text</button>
+<div id="result">Your summary will appear here.</div>
+</main>
+<script>
+document.getElementById("summarize").onclick = () => {
+  const text = document.getElementById("source").value.trim();
+  const result = document.getElementById("result");
+
+  if (!text) {
+    result.textContent = "Please enter some text first.";
+    return;
+  }
+
+  result.textContent =
+    "Interface ready! MCP connection is coming next.";
+};
+</script>
+</body>
+  </html>
+  
